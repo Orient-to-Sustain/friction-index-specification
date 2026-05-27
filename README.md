@@ -389,6 +389,57 @@ confirmed when Human Coordination Score exceeds 6
 while Mechanical Health Score remains below 2 
 (Track 1/2 indicators green or early yellow).
 
+---
+
+### Cascade Weighting Protocol
+
+**Theoretical basis:** The Degradation Cascade 
+sequence identifies a causal chain between 
+indicator failures that is not captured by 
+treating each threshold crossing independently.
+
+The sequence runs as follows:
+```
+[M2 Legitimacy Signal Fails]
+↓
+[Narrative Logs Poisoned by Omission]
+↓
+[Reputation Metrics Corrupted]
+↓
+[H2 Validator Concentration Accelerates]
+↓
+[Power Head Capture — Terminal State]
+```
+
+**The mechanic:** When M2 (Organic vs Automated 
+Volume) crosses yellow, this is identified as a 
+Legitimacy Layer failure signal. The degradation 
+cascade predicts that Power Head capture — 
+measurable through H2 (Validator Concentration 
+Delta) — follows Legitimacy Head failure with 
+increased velocity.
+
+**The adjustment:** When M2 crosses yellow, the 
+composite weighting of H2 automatically increases 
+by 5 percentage points. This increase is drawn 
+equally from H4 (2.5 percentage points) and H5 
+(2.5 percentage points).
+
+**Rationale for pre-registration:** This adjustment 
+is derived from the framework's structural 
+degradation cascade logic, not fitted to 
+historical data. It reflects a theoretical 
+causal relationship between indicator failures 
+and is therefore consistent with the 
+pre-registration integrity of this specification.
+
+**Cascade weighting is applied in the product 
+composite score only — not in the backtest 
+scoring, where indicators are reported as 
+independent time series.**
+
+---
+
 ### Product Scoring — Option A (Weighted Composite)
 
 For the live product following backtest validation, 
@@ -401,6 +452,8 @@ the framework's collapse sequence predicts they
 appear first. Their early crossing is the most 
 structurally significant signal.
 
+**Standard Weighting (M2 Green):**
+
 | Indicator | Weight | Rationale |
 |-----------|--------|-----------|
 | H1 Governance Participation | 20% | Tier 1 — earliest human signal |
@@ -412,11 +465,29 @@ structurally significant signal.
 | M1 Transaction Error Rate | 5% | Tier 2 — mechanical stress |
 | M2 Organic vs Automated Volume | 0% backtest / included live | Ghost ship signal |
 
+**Cascade Weighting (M2 Yellow or Red):**
+
+| Indicator | Standard Weight | Cascade Weight | Change |
+|-----------|----------------|----------------|--------|
+| H1 Governance Participation | 20% | 20% | None |
+| H2 Validator Concentration Delta | 20% | 25% | +5% |
+| H6 Cross-Chain Migration | 15% | 15% | None |
+| H3 GitHub PR Friction | 15% | 15% | None |
+| H4 Developer Wallet Behavior | 15% | 12.5% | -2.5% |
+| H5 Treasury Composition | 10% | 7.5% | -2.5% |
+| M1 Transaction Error Rate | 5% | 5% | None |
+| M2 Organic vs Automated Volume | included live | included live | Trigger |
+
+**Cascade weighting activates automatically 
+when M2 crosses yellow and remains active 
+until M2 returns to green for 30 consecutive days.**
+
 Note: M2 weighting is set to 0% in the backtest 
 because its primary function is ghost ship 
 identification rather than collapse prediction. 
 It is included at 5% weight in the live product 
-composite, reducing H1 and H2 to 17.5% each.
+composite, reducing H1 and H2 proportionally 
+under standard weighting.
 
 ---
 
