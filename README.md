@@ -570,3 +570,41 @@ versioned specification with explicit change log.
 The original Version 1.0 commit hash remains the 
 reference point for the initial backtest. 
 Subsequent versions apply only to subsequent analyses.
+
+---
+
+## Limitations
+
+**Limitation 1 — Foundation intermediation:** Algorand's 
+foundation-heavy structure means a portion of buffer layer 
+behavior runs through the Algorand Foundation rather than 
+being fully on-chain. Some H4 (Core Developer Wallet 
+Behavior) signals may be partially obscured by the 
+foundation acting as intermediary between individual 
+actors and on-chain behavior. This is a data availability 
+constraint specific to this backtest case, not a 
+methodology flaw. Chains with lighter foundation 
+intermediation will produce cleaner H4 signals.
+
+**Limitation 2 — Market cycle confounding:** The 
+2021-2023 analysis window coincides with a broad crypto 
+market downturn affecting all chains simultaneously. 
+Distinguishing Algorand-specific structural decay from 
+market-wide pressure requires careful baseline 
+normalization. The delta-from-baseline threshold 
+definitions partially address this but do not 
+eliminate it. Future applications during periods of 
+market-wide growth will produce cleaner signal 
+isolation.
+
+**Limitation 3 — Single case proof of concept:** A 
+single backtest establishes proof of concept, not 
+general validity. Algorand's deterioration was 
+partially legible in hindsight, which creates a 
+selection bias risk even with pre-registration 
+controls in place. A second backtest on a more 
+ambiguous case — where deterioration was not legible 
+in hindsight prior to data collection — is required 
+before general validity claims can be published. 
+The pre-registration commit mitigates but does not 
+eliminate this risk.
