@@ -122,7 +122,34 @@ sustained across two consecutive governance periods.
 - **Tier:** 1 — Most leading. Governance exit requires no 
 financial commitment to execute. It precedes all other 
 human departure signals.
+- **Manufactured Endpoints overlay:** When H1 participation 
+is stable or rising, analysts must assess whether governance 
+activity shows Vector Asymmetry before treating the signal 
+as genuinely healthy. Vector Asymmetry is present when 
+accountability processes consistently terminate at the same 
+defensive perimeter using different operational excuses across 
+multiple governance periods. The diagnostic rule: one broken 
+governance process is noise; a consistent pattern of processes 
+terminating at the same boundary is a verified Manufactured 
+Endpoint — an accountability event structurally designed to 
+terminate before reaching the extraction architecture it 
+appears to investigate.
 
+  When Vector Asymmetry is detected, H1 participation data 
+  should be treated as potentially manufactured. Elevated 
+  participation driven by accountability theater can produce 
+  a false green signal during exactly the period when capture 
+  is being consolidated. In this case H1 is flagged and 
+  weighted down in the composite score pending assessment 
+  of whether participation reflects genuine buffer layer 
+  engagement or procedural performance.
+
+  **Crypto expression:** A DAO launches a Community Review 
+  Board with high participation rates while the core multisig 
+  remains unchanged. Participation is real. Correction is 
+  structurally impossible. The participation signal is 
+  manufactured.
+  
 ---
 
 **H2: Validator Concentration Delta**
